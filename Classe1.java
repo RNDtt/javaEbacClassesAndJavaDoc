@@ -20,5 +20,12 @@ public class Classe1 {
 
     private int cep;
 
+    private int getCep(){
+
+        return "Seu cep é " + cep;
+    }
+    private void setcep(int newCep){
+        this.cep = newCep;
+    }
 
 }
